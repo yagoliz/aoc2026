@@ -1,0 +1,7 @@
+[project]
+name = "aoc2026"
+version = "0.1.0"
+description = "AoC Solver"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
