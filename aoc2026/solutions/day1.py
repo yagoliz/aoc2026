@@ -1,0 +1,27 @@
+import math
+
+from ..tools.read_input import read_as_int_list
+from .base import BaseSolution
+
+
+class Day1(BaseSolution):
+    def __init__(self, input: str):
+        self.input = read_as_int_list(input)
+
+    def section1(self) -> str:
+        id_list = {}
+        for number in self.input:
+            id_list[number] = id_list.get(number, 0) + 1
+
+        top3 = [
+            x[0] for x in sorted(id_list.items(), key=lambda x: x[1], reverse=True)
+        ][0:3]
+        return str(math.prod(top3))
+
+    def section2(self) -> str:
+        id_list = {}
+        for number in self.input:
+            id_list[number] = id_list.get(number, 0) + 1
+
+        bottom3 = [x[0] for x in sorted(id_list.items(), key=lambda x: x[1])][0:3]
+        return str(math.prod(bottom3))
