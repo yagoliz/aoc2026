@@ -3,8 +3,8 @@ from .base import BaseSolution
 
 
 class Day2(BaseSolution):
-    def __init__(self, input: str):
-        self.input = read_as_str(input)
+    def __init__(self, input: str | None = None):
+        self.input = read_as_str(input) if input is not None else None
 
         # Order of words: 'roygbv'
         self.order = {
@@ -16,7 +16,13 @@ class Day2(BaseSolution):
             "v": 5,
         }
 
+    def provide_input(self, input: str):
+        self.input = input
+
     def section1(self) -> str:
+        if self.input is None:
+            raise RuntimeError("No input selected")
+
         curr_pos, distance, total_length = 0, 0, len(self.order.keys())
         for letter in self.input:
             next_pos = self.order[letter]
@@ -30,6 +36,9 @@ class Day2(BaseSolution):
         return str(distance)
 
     def section2(self) -> str:
+        if self.input is None:
+            raise RuntimeError("No input selected")
+
         total_letters = {
             "r": 0,
             "o": 0,

@@ -3,12 +3,17 @@ import argparse
 
 def get_day_body(day: int) -> str:
     return f"""
+from typing import Any
+
 from .base import BaseSolution
 
 
 class Day{day}(BaseSolution):
     def __init__(self, input: str):
         pass
+
+    def provide_input(self, input: Any):
+        return super().provide_input(input)
 
     def section1(self) -> str:
         return super().section1()

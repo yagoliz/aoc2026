@@ -1,9 +1,10 @@
 from abc import ABC, abstractmethod
+from typing import Any
 
 
 class BaseSolution(ABC):
     @abstractmethod
-    def __init__(self, input: str):
+    def __init__(self, input: str | None):
         pass
 
     def solve(self, day: int, section: int | None = None):
@@ -17,6 +18,10 @@ class BaseSolution(ABC):
                 print(f"Day {day} - Section 2: {self.section2()}")
             case _:
                 raise RuntimeError(f"Unsupported section number {section}")
+
+    @abstractmethod
+    def provide_input(self, input: Any):
+        self.input = input
 
     @abstractmethod
     def section1(self) -> str:
