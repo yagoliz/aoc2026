@@ -22,11 +22,29 @@ class Day{day}(BaseSolution):
         return super().section2()
 """
 
+def get_day_test_body(day: int) -> str:
+    return f"""
+from aoc2026 import Day{day}
+
+
+def test_section_1():
+    pass
+
+
+def test_section_2():
+    pass
+
+"""
+
 
 def main(day: int):
     program_str = get_day_body(day)
     with open(f"./aoc2026/solutions/day{day}.py", "w") as file:
         file.write(program_str)
+
+    program_test_str = get_day_test_body(day)
+    with open(f"./tests/test_day{day}.py", "w") as file:
+        file.write(program_test_str)
 
 
 if __name__ == "__main__":

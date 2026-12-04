@@ -1,12 +1,13 @@
 import math
 
-from ..tools.read_input import read_as_int_list
+from ..io.read_input import read_as_int_list
 from .base import BaseSolution
 
 
 class Day1(BaseSolution):
     def __init__(self, input: str | None = None):
-        self.input = read_as_int_list(input) if input is not None else None
+        if input is not None:
+            self.input = read_as_int_list(input)
 
     def provide_input(self, input: list[int]):
         self.input = input

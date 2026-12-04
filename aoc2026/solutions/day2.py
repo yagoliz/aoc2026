@@ -1,10 +1,11 @@
-from ..tools.read_input import read_as_str
+from ..io.read_input import read_as_str
 from .base import BaseSolution
 
 
 class Day2(BaseSolution):
     def __init__(self, input: str | None = None):
-        self.input = read_as_str(input) if input is not None else None
+        if input is not None:
+            self.input = read_as_str(input)
 
         # Order of words: 'roygbv'
         self.order = {

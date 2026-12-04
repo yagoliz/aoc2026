@@ -1,15 +1,13 @@
 from collections import OrderedDict
 from itertools import combinations
 
-from ..tools.read_input import read_as_grid
+from ..io.read_input import read_as_grid
 from .base import BaseSolution
 
 
 class Day3(BaseSolution):
     def __init__(self, input: str | None = None):
-        if input is None:
-            pass
-        else:
+        if input is not None:
             grid = read_as_grid(input)
             rows, cols = len(grid), len(grid[0])
 

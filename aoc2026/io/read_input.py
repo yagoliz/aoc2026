@@ -1,3 +1,11 @@
+def read_as_int_list(input: str) -> list[int]:
+    """
+    Simple utility function to read lines of a file as a list of ints
+    """
+    with open(input) as file:
+        return [int(x) for x in file]
+
+
 def read_as_str(input: str) -> str:
     """
     Simple utility function to read lines of a file as an str
@@ -6,12 +14,12 @@ def read_as_str(input: str) -> str:
         return file.read().strip()
 
 
-def read_as_int_list(input: str) -> list[int]:
+def read_as_str_list(input: str) -> list[str]:
     """
-    Simple utility function to read lines of a file as a list of ints
+    Simple utility function to read lines of a file as a list of str
     """
     with open(input) as file:
-        return [int(x) for x in file]
+        return file.read().strip().split("\n")
 
 def read_as_grid(input: str) -> list[list[str]]:
     """
