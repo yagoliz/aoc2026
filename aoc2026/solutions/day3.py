@@ -51,7 +51,7 @@ class Day3(BaseSolution):
 
         return str(num_squares)
 
-    def section2(self) -> str:
+    def section2(self, **kwargs) -> str:
         if self.input is None:
             raise RuntimeError("No input selected")
 

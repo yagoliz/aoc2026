@@ -11,10 +11,9 @@
     "cwd": "$ZED_WORKTREE_ROOT",
     "args": [
       "--day",
-      "2",
+      "6",
       "--section",
-      "2",
-      "--test"
+      "1",
     ],
   }
 ]

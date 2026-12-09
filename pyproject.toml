@@ -5,5 +5,6 @@ description = "AoC Solver"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "networkx>=3.7",
     "pytest>=9.2.0",
 ]

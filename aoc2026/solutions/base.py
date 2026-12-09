@@ -28,5 +28,5 @@ class BaseSolution(ABC):
         pass
 
     @abstractmethod
-    def section2(self) -> str:
+    def section2(self, **kwargs) -> str:
         pass

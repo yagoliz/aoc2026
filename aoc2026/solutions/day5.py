@@ -45,7 +45,7 @@ class Day5(BaseSolution):
 
         return str(sum(nums))
 
-    def section2(self) -> str:
+    def section2(self, **kwargs) -> str:
         nums = {0}
         queue = [0]
         while queue:

@@ -25,7 +25,7 @@ class Day1(BaseSolution):
         ][0:3]
         return str(math.prod(top3))
 
-    def section2(self) -> str:
+    def section2(self, **kwargs) -> str:
         if self.input is None:
             raise RuntimeError("No input selected")
 

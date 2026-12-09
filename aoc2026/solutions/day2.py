@@ -36,7 +36,7 @@ class Day2(BaseSolution):
 
         return str(distance)
 
-    def section2(self) -> str:
+    def section2(self, **kwargs) -> str:
         if self.input is None:
             raise RuntimeError("No input selected")
 

@@ -36,7 +36,7 @@ class Day4(BaseSolution):
 
         return str(sum_labels)
 
-    def section2(self) -> str:
+    def section2(self, **kwargs) -> str:
         if self.input is None:
             raise RuntimeError("No input selected")
 
