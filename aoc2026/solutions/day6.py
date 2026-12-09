@@ -52,7 +52,8 @@ class Day6(BaseSolution):
 
         # A is (0,0), B is (n-1,0): dA = x+y, dB = (n-1-x)+y
         pos = {
-            v: ((dA[v] - dB[v] + n - 1) // 2, (dA[v] + dB[v] - n + 1) // 2) for v in self.input
+            v: ((dA[v] - dB[v] + n - 1) // 2, (dA[v] + dB[v] - n + 1) // 2)
+            for v in self.input
         }
 
         for swap, sx, sy in product([0, 1], [1, -1], [1, -1]):
