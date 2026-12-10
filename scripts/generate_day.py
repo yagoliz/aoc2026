@@ -18,7 +18,7 @@ class Day{day}(BaseSolution):
     def section1(self) -> str:
         return super().section1()
 
-    def section2(self) -> str:
+    def section2(self, **kwargs) -> str:
         return super().section2()
 """
 
