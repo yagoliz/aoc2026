@@ -28,3 +28,15 @@ def read_as_grid(input: str) -> list[list[str]]:
     with open(input) as file:
         lines = file.readlines()
         return [list(line.strip()) for line in lines]
+
+def read_as_blocks(input: str) -> dict[int, list[str]]:
+    """
+    Simple utility function to read lines of a file as multiple components
+    They must be separated by \n\n
+    """
+    with open(input) as file:
+        puzzles = file.read().strip().split("\n\n")
+
+        return {
+            i: puzzle.split("\n") for i, puzzle in enumerate(puzzles)
+        }

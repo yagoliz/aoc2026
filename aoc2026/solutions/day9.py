@@ -1,15 +1,14 @@
-
-from typing import Any
-
+from ..io.read_input import read_as_str_list
 from .base import BaseSolution
 
 
 class Day9(BaseSolution):
-    def __init__(self, input: str):
-        pass
+    def __init__(self, input: str | None = None):
+        if input is not None:
+            self.input = read_as_str_list(input)
 
-    def provide_input(self, input: Any):
-        return super().provide_input(input)
+    def provide_input(self, input: str):
+        self.input = input.strip().splitlines()
 
     def section1(self) -> str:
         return super().section1()
